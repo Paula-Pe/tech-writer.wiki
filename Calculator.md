@@ -1,4 +1,3 @@
-# Calculator
 ## What can you do with it?
 You can use the calculator to perform any calculation such as the followings:
 * Addition
